@@ -8,6 +8,16 @@ h1{
     text-align:center;
 }
 
+.info-login{
+    background-color: #e8f4ff;
+    border: 1px solid #007bff;
+    padding: 15px;
+    width: 300px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
 .formulario{
     width:400px;
     margin:auto;

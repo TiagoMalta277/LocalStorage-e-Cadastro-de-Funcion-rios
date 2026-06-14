@@ -1,3 +1,18 @@
+let usuario =
+JSON.parse(
+    sessionStorage.getItem("usuarioLogado")
+);
+
+if(!usuario)
+{
+    window.location.href = "index.html";
+}
+
+if(usuario.tipo !== "admin")
+{
+    window.location.href = "boasvindas.html";
+}
+
 let funcionarios =
 JSON.parse(
     localStorage.getItem("funcionarios")
@@ -129,4 +144,20 @@ function limparFormulario()
     document.getElementById("cargo").value = "";
     document.getElementById("departamento").value = "";
     document.getElementById("senha").value = "";
+}
+
+document
+.getElementById("logout")
+.addEventListener(
+    "click",
+    sair
+);
+
+function sair()
+{
+    sessionStorage.removeItem(
+        "usuarioLogado"
+    );
+
+    window.location.href = "index.html";
 }

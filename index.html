@@ -3,39 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de Funcionários</title>
+    <title>Login do Sistema</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <h1>Login do Sistema</h1>
 
-    <h1>Cadastro de Funcionários</h1>
+    <p class="info-login">
+        Para acessar a área de cadastro utilize:
+        <br><strong>admin / 1234</strong>
+    </p>
 
     <div class="formulario">
 
-        <input type="text" id="nome" placeholder="Nome">
+    <input
+        type="text"
+        id="email"
+        placeholder="E-mail ou usuário">
 
-        <input type="email" id="email" placeholder="E-mail">
+    <input
+        type="password"
+        id="senha"
+        placeholder="Senha">
 
-        <input type="text" id="cargo" placeholder="Cargo">
+    <button id="btnEntrar">
+        Entrar
+    </button>
 
-        <input type="text" id="departamento" placeholder="Departamento">
-
-        <input type="password" id="senha" placeholder="Senha">
-
-        <button id="btnCadastrar">
-            Cadastrar Funcionário
-        </button>
+    <p id="mensagem"></p>
 
     </div>
 
-    <h2 id="quantidade">
-        Total de Funcionários: 0
-    </h2>
-
-    <div id="listaFuncionarios"></div>
-
-    <script src="script.js"></script>
+    <script src="login.js"></script>
 
 </body>
 </html>
